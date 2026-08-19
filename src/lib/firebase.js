@@ -37,18 +37,38 @@ function getDb() {
   return dbPromise
 }
 
+let analyticsPromise = null
+
 /**
- * Starts Google Analytics once the page has loaded. Silently no-ops without a
- * measurement ID (Analytics not yet linked in the Firebase console) or in
- * environments the SDK can't measure in (e.g. blocked storage, some browsers).
+ * Lazily loads GA4 and caches the instance so the automatic page_view on boot and
+ * later trackEvent() calls from CTA clicks share one connection. Resolves to null
+ * without a measurement ID, or in environments the SDK can't measure in (blocked
+ * storage, some browsers) — every caller treats a null result as a silent no-op.
  */
+function getAnalyticsInstance() {
+  if (!firebaseReady || !config.measurementId) return Promise.resolve(null)
+  if (!analyticsPromise) {
+    analyticsPromise = Promise.all([import('firebase/analytics'), getApp()]).then(
+      async ([{ isSupported, getAnalytics }, app]) => ((await isSupported()) ? getAnalytics(app) : null)
+    )
+  }
+  return analyticsPromise
+}
+
+/** Starts Google Analytics once the page has loaded. */
 export async function initAnalytics() {
-  if (!firebaseReady || !config.measurementId) return
-  const [{ isSupported, getAnalytics }, app] = await Promise.all([
-    import('firebase/analytics'),
-    getApp(),
-  ])
-  if (await isSupported()) getAnalytics(app)
+  await getAnalyticsInstance()
+}
+
+/**
+ * Fires a GA4 event — used to mark WhatsApp CTA clicks as leads (event `generate_lead`)
+ * so the funnel is visible in Analytics instead of only raw page views.
+ */
+export async function trackEvent(name, params) {
+  const analytics = await getAnalyticsInstance()
+  if (!analytics) return
+  const { logEvent } = await import('firebase/analytics')
+  logEvent(analytics, name, params)
 }
 
 /** Saves an order to the `pedidos` collection and returns its id. */

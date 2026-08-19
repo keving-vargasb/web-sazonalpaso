@@ -8,3 +8,5 @@ export async function saveOrder() {
 }
 
 export async function initAnalytics() {}
+
+export async function trackEvent() {}

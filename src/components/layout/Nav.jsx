@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import Pot from '../Pot'
 import { brand } from '../../content/site'
+import { trackEvent } from '../../lib/firebase'
 
 const links = [
   { href: '#tray', label: 'La bandeja' },
@@ -48,7 +49,11 @@ export default function Nav() {
               {link.label}
             </a>
           ))}
-          <a href="#order" className="boton-primario !px-5 !py-2.5 !text-sm">
+          <a
+            href="#order"
+            className="boton-primario !px-5 !py-2.5 !text-sm"
+            onClick={() => trackEvent('cta_click', { ubicacion: 'nav_desktop' })}
+          >
             Pedir almuerzo
           </a>
         </nav>
@@ -86,7 +91,10 @@ export default function Nav() {
             ))}
             <a
               href="#order"
-              onClick={() => setOpen(false)}
+              onClick={() => {
+                setOpen(false)
+                trackEvent('cta_click', { ubicacion: 'nav_mobile' })
+              }}
               className="boton-primario mt-1 w-full"
             >
               Pedir almuerzo

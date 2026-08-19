@@ -1,5 +1,6 @@
 import Pot from '../Pot'
 import { brand, combo } from '../../content/site'
+import { trackEvent } from '../../lib/firebase'
 
 export default function Footer() {
   return (
@@ -30,7 +31,13 @@ export default function Footer() {
           <p className="rotulo mb-4 text-naranja">Contacto</p>
           <ul className="space-y-2 text-sm text-tinta/70">
             <li>
-              <a href={`https://wa.me/${brand.whatsapp}`} target="_blank" rel="noopener noreferrer" className="hover:text-naranja">
+              <a
+                href={`https://wa.me/${brand.whatsapp}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-naranja"
+                onClick={() => trackEvent('generate_lead', { method: 'whatsapp', ubicacion: 'footer' })}
+              >
                 WhatsApp +{brand.whatsapp}
               </a>
             </li>

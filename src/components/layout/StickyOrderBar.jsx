@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { brand, combo } from '../../content/site'
+import { trackEvent } from '../../lib/firebase'
 
 const whatsappHref = `https://wa.me/${brand.whatsapp}?text=${encodeURIComponent(
   'Hola, quiero hacer un pedido de Sazón al Paso.'
@@ -52,6 +53,7 @@ export default function StickyOrderBar() {
           target="_blank"
           rel="noopener noreferrer"
           className="boton-primario !px-5 !py-3 shrink-0"
+          onClick={() => trackEvent('generate_lead', { method: 'whatsapp', ubicacion: 'sticky_bar' })}
         >
           Pedir ahora
         </a>

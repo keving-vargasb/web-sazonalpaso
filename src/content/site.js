@@ -17,8 +17,6 @@ export const combo = {
   nombre: 'Almuerzo completo',
   precio: 'Desde $16.000',
   nota: 'Precio desde $16.000, según el menú del día.',
-  // Big centered caption shown at the peak of the hero's scroll-in moment.
-  momento: 'El almuerzo completo.',
   // The tray: one big compartment and three small ones, like the styrofoam one.
   divisiones: [
     {
@@ -113,13 +111,12 @@ export const trust = [
 export const companies = {
   titulo: 'Almuerzos para tu equipo o evento',
   texto:
-    'Llevamos el almuerzo a oficinas, obras, eventos y academias de baile: si en tu equipo o actividad almuerzan varios, no tienen que salir a buscar. Cotizamos por cantidad, llegamos a una sola hora acordada y facturamos al cierre del mes.',
+    'Llevamos el almuerzo a oficinas, obras, eventos y academias de baile: si en tu equipo o actividad almuerzan varios, no tienen que salir a buscar. Cotizamos por cantidad y llegamos a una sola hora acordada.',
   puntos: [
     'Desde 10 almuerzos diarios',
     'Oficinas, obras, eventos y academias de baile',
     'Hora fija de entrega, acordada contigo',
     'Menú de la semana por anticipado',
-    'Cuenta de cobro mensual',
   ],
 }
 
@@ -144,7 +141,7 @@ export const faq = [
   {
     pregunta: '¿Hacen pedidos para empresas, eventos o academias?',
     respuesta:
-      'Sí, llevamos el almuerzo a oficinas, obras, eventos y academias de baile, desde 10 almuerzos diarios, con hora fija de entrega acordada contigo y cuenta de cobro mensual. Escríbenos por WhatsApp para cotizar.',
+      'Sí, llevamos el almuerzo a oficinas, obras, eventos y academias de baile, desde 10 almuerzos diarios, con hora fija de entrega acordada contigo. Escríbenos por WhatsApp para cotizar.',
   },
   {
     pregunta: '¿Necesito descargar una app o crear una cuenta?',

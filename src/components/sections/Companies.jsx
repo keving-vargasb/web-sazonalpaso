@@ -1,5 +1,6 @@
 import { companies, brand } from '../../content/site'
 import { useReveal } from '../../hooks/useReveal'
+import { trackEvent } from '../../lib/firebase'
 
 export default function Companies() {
   const [ref, visible] = useReveal()
@@ -15,7 +16,11 @@ export default function Companies() {
             <p className="rotulo mb-3 text-naranja">Pedidos por cantidad</p>
             <h2 className="titulo-seccion">{companies.titulo}</h2>
             <p className="mt-5 text-lg text-tinta/75">{companies.texto}</p>
-            <a href="#order" className="boton-primario mt-8">
+            <a
+              href="#order"
+              className="boton-primario mt-8"
+              onClick={() => trackEvent('cta_click', { ubicacion: 'companies_cta' })}
+            >
               Cotizar para mi equipo
             </a>
           </div>
@@ -49,6 +54,7 @@ export default function Companies() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-tiquete text-sm text-tinta underline decoration-naranja decoration-2 underline-offset-4"
+                onClick={() => trackEvent('generate_lead', { method: 'whatsapp', ubicacion: 'companies' })}
               >
                 WhatsApp +{brand.whatsapp}
               </a>

@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { brand } from '../../content/site'
+import { trackEvent } from '../../lib/firebase'
 
 const PEDIDO_MSG = 'Hola, quiero hacer un pedido de Sazón al Paso.'
 const waHref = (message) => `https://wa.me/${brand.whatsapp}?text=${encodeURIComponent(message)}`
@@ -102,6 +103,7 @@ export default function WhatsappButton() {
               target="_blank"
               rel="noopener noreferrer"
               className="mt-4 flex items-center justify-center gap-2 rounded-full bg-whatsapp px-5 py-3 font-display font-semibold text-white transition-transform duration-150 hover:brightness-105 active:scale-[0.97]"
+              onClick={() => trackEvent('generate_lead', { method: 'whatsapp', ubicacion: 'popup_flotante' })}
             >
               <WhatsappIcon className="h-5 w-5" />
               Hablar por WhatsApp

@@ -1,5 +1,6 @@
 import { brand, combo, trust } from '../../content/site'
 import { useReveal } from '../../hooks/useReveal'
+import { trackEvent } from '../../lib/firebase'
 
 const whatsappHref = `https://wa.me/${brand.whatsapp}?text=${encodeURIComponent(
   'Hola, quiero hacer un pedido de Sazón al Paso.'
@@ -26,6 +27,7 @@ export default function Contact() {
           target="_blank"
           rel="noopener noreferrer"
           className="group relative mt-8 inline-flex"
+          onClick={() => trackEvent('generate_lead', { method: 'whatsapp', ubicacion: 'contacto_cta' })}
         >
           <span
             aria-hidden="true"
@@ -55,6 +57,7 @@ export default function Contact() {
               target="_blank"
               rel="noopener noreferrer"
               className="font-tiquete text-sm text-tinta underline decoration-tinta/50 decoration-2 underline-offset-4"
+              onClick={() => trackEvent('generate_lead', { method: 'whatsapp', ubicacion: 'contacto_numero' })}
             >
               +{brand.whatsapp}
             </a>
