@@ -17,9 +17,9 @@ export default function Contact() {
       >
         <p className="rotulo mb-3 text-tinta">Contáctanos</p>
         <h2 className="titulo-seccion text-white">Haz tu pedido por WhatsApp.</h2>
-        <p className="mx-auto mt-5 max-w-md text-lg text-tinta/80">
-          Por ahora recibimos los pedidos directo por WhatsApp: escríbenos y te confirmamos hora
-          y punto de entrega. Pedidos hasta las {brand.pedidosHasta}
+        <p className="mx-auto mt-5 max-w-md text-lg text-tinta/80">{brand.datosPedido}</p>
+        <p className="mx-auto mt-3 max-w-md text-sm text-tinta/60">
+          Pedidos hasta las {brand.pedidosHasta}. {brand.horarioNota}
         </p>
 
         <a

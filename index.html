@@ -68,7 +68,7 @@
         "openingHoursSpecification": {
           "@type": "OpeningHoursSpecification",
           "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-          "opens": "11:30",
+          "opens": "12:00",
           "closes": "14:00"
         },
         "hasMenu": {
@@ -92,7 +92,7 @@
                 {
                   "@type": "MenuItem",
                   "name": "El jugo",
-                  "description": "Jugo natural del día, en agua o leche: mora, lulo, maracuyá o guanábana."
+                  "description": "Jugo natural del día, en agua: mora, lulo, maracuyá o guanábana."
                 },
                 {
                   "@type": "MenuItem",
@@ -103,8 +103,8 @@
             },
             {
               "@type": "MenuSection",
-              "name": "Arma tu menú",
-              "description": "Manejamos cualquier menú colombiano bajo pedido, cotizado por WhatsApp.",
+              "name": "Menú para eventos, empresas y grupos",
+              "description": "Propuesta de menú a la medida para eventos, empresas, celebraciones y pedidos grandes, cotizada por WhatsApp.",
               "hasMenuItem": [
                 { "@type": "MenuItem", "name": "Arroz con pollo" },
                 { "@type": "MenuItem", "name": "Carne asada" },
@@ -146,15 +146,15 @@
             "name": "¿Cómo hago un pedido?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Nos escribes por WhatsApp con cuántos almuerzos quieres y a dónde llegan. Te confirmamos hora exacta de entrega y punto de encuentro en minutos."
+              "text": "Nos escribes por WhatsApp contándonos a nombre de quién es el pedido, cuántos almuerzos necesitas y dónde deseas recibir tu entrega. Te confirmamos hora exacta y punto de encuentro en minutos."
             }
           },
           {
             "@type": "Question",
-            "name": "¿Hasta qué hora puedo pedir?",
+            "name": "¿Hasta qué hora puedo pedir y cuál es el horario de entrega?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Hasta las 10:00 a.m. para el almuerzo del día. Entregamos de lunes a viernes entre 11:30 a.m. y 2:00 p.m. Para contrataciones y pedidos en cantidad no aplica esta hora: se coordinan solo con anticipación."
+              "text": "Pides hasta las 10:00 a.m. para el almuerzo del día. Entregamos de lunes a viernes, de 12:00 p.m. a 2:00 p.m. ¿Necesitas tu almuerzo en un horario específico? ¡Coméntanos y, por supuesto, te ayudamos! Para contrataciones y pedidos en cantidad esta hora no aplica: se coordinan con anticipación."
             }
           },
           {
@@ -162,7 +162,15 @@
             "name": "¿Cuánto cuesta el almuerzo y qué incluye?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Desde $16.000, según el menú del día. Incluye plato fuerte, sopa o arroz con leche, jugo natural y gelatina."
+              "text": "Desde $16.000, según el menú del día. Incluye plato fuerte, sopa o arroz con leche, jugo natural y gelatina. Todo se cocina la misma mañana, nada de comida recalentada."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Puedo pedir un menú especial o armar mi propio almuerzo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "El almuerzo del día depende del menú disponible esa fecha. Si quieres un menú especial o una preparación distinta, cuéntanos qué necesitas y llegamos a un acuerdo para complacerte. Para eventos, empresas o pedidos grandes sí armamos contigo una propuesta de menú completa."
             }
           },
           {
@@ -171,6 +179,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Sí, llevamos el almuerzo a oficinas, obras, eventos y academias de baile, desde 10 almuerzos diarios, con hora fija de entrega acordada contigo. Escríbenos por WhatsApp para cotizar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo funciona el pago en pedidos empresariales con cuenta de cobro?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "En pedidos empresariales con cuenta de cobro es necesario un abono previo o el pago total antes de la entrega. Esto nos permite garantizar tu almuerzo y el de todo tu equipo."
             }
           },
           {
@@ -206,51 +222,76 @@
         <ul>
           <li>El seco — proteína a la plancha o guisada, arroz blanco y tajada.</li>
           <li>La sopa del día (algunos días, arroz con leche).</li>
-          <li>Jugo natural del día, en agua o leche.</li>
+          <li>Jugo natural del día, en agua.</li>
           <li>Gelatina de la casa.</li>
         </ul>
-        <h2>Arma tu menú</h2>
         <p>
-          Manejamos cualquier menú colombiano bajo pedido: arroz con pollo, carne asada, frijoles,
-          lentejas, ensaladas, pechuga gratinada, arroz paisa, bandeja paisa, sudado de pollo,
-          pollo dorado, ajiaco, sancocho, pasta, jugo de lulo, jugo de maracuyá, jugo de mora.
-          Escríbenos por WhatsApp con lo que se te antoje y armamos el menú contigo, para ti o
-          para todo tu equipo.
+          El menú del almuerzo diario cambia todos los días y se publica cada mañana por WhatsApp.
+          ¿Quieres un menú especial? Cuéntanos qué necesitas y llegamos a un acuerdo para
+          encontrar la mejor opción y complacerte.
+        </p>
+        <h2>Menú para eventos, empresas y grupos</h2>
+        <p>
+          Para reuniones, empresas, celebraciones o cualquier pedido grande armamos contigo una
+          propuesta de menú: arroz con pollo, carne asada, frijoles, lentejas, ensaladas, pechuga
+          gratinada, arroz paisa, bandeja paisa, sudado de pollo, pollo dorado, ajiaco, sancocho,
+          pasta, jugo de lulo, jugo de maracuyá, jugo de mora. Escríbenos por WhatsApp y lo
+          conversamos.
         </p>
         <h2>Cómo pedir</h2>
         <ol>
-          <li>Escribes por WhatsApp cuántos almuerzos y a dónde, antes de las 10:00 a.m.</li>
+          <li>
+            Escribes por WhatsApp a nombre de quién es el pedido, cuántos almuerzos y a dónde,
+            antes de las 10:00 a.m.
+          </li>
           <li>Te confirmamos hora exacta de entrega y punto de encuentro.</li>
-          <li>La bandeja llega caliente y sellada entre 11:30 a.m. y 2:00 p.m., lunes a viernes.</li>
+          <li>La bandeja llega caliente y sellada entre 12:00 p.m. y 2:00 p.m., lunes a viernes.</li>
         </ol>
+        <p>¿Necesitas tu almuerzo en un horario específico? Coméntanos y te ayudamos.</p>
         <h2>Almuerzos para empresas, eventos y academias</h2>
         <p>
           Pedidos por cantidad para oficinas, obras, eventos y academias de baile: desde 10
-          almuerzos diarios y hora fija de entrega.
+          almuerzos diarios y hora fija de entrega. En pedidos con cuenta de cobro es necesario un
+          abono previo o el pago total antes de la entrega, para garantizar el almuerzo.
         </p>
         <h2>Preguntas frecuentes</h2>
         <dl>
           <dt>¿Cómo hago un pedido?</dt>
           <dd>
-            Nos escribes por WhatsApp con cuántos almuerzos quieres y a dónde llegan. Te
-            confirmamos hora exacta de entrega y punto de encuentro en minutos.
+            Nos escribes por WhatsApp contándonos a nombre de quién es el pedido, cuántos
+            almuerzos necesitas y dónde deseas recibir tu entrega. Te confirmamos hora exacta y
+            punto de encuentro en minutos.
           </dd>
-          <dt>¿Hasta qué hora puedo pedir?</dt>
+          <dt>¿Hasta qué hora puedo pedir y cuál es el horario de entrega?</dt>
           <dd>
-            Hasta las 10:00 a.m. para el almuerzo del día. Entregamos de lunes a viernes entre
-            11:30 a.m. y 2:00 p.m. Para contrataciones y pedidos en cantidad no aplica esta hora:
-            se coordinan solo con anticipación.
+            Pides hasta las 10:00 a.m. para el almuerzo del día. Entregamos de lunes a viernes, de
+            12:00 p.m. a 2:00 p.m. ¿Necesitas tu almuerzo en un horario específico? ¡Coméntanos y,
+            por supuesto, te ayudamos! Para contrataciones y pedidos en cantidad esta hora no
+            aplica: se coordinan con anticipación.
           </dd>
           <dt>¿Cuánto cuesta el almuerzo y qué incluye?</dt>
           <dd>
             Desde $16.000, según el menú del día. Incluye plato fuerte, sopa o arroz con leche,
-            jugo natural y gelatina.
+            jugo natural y gelatina. Todo se cocina la misma mañana, nada de comida recalentada.
+          </dd>
+          <dt>¿Puedo pedir un menú especial o armar mi propio almuerzo?</dt>
+          <dd>
+            El almuerzo del día depende del menú disponible esa fecha. Si quieres un menú especial
+            o una preparación distinta, cuéntanos qué necesitas y llegamos a un acuerdo para
+            complacerte. Para eventos, empresas o pedidos grandes sí armamos contigo una propuesta
+            de menú completa.
           </dd>
           <dt>¿Hacen pedidos para empresas, eventos o academias?</dt>
           <dd>
             Sí, llevamos el almuerzo a oficinas, obras, eventos y academias de baile, desde 10
             almuerzos diarios, con hora fija de entrega acordada contigo. Escríbenos por WhatsApp
             para cotizar.
+          </dd>
+          <dt>¿Cómo funciona el pago en pedidos empresariales con cuenta de cobro?</dt>
+          <dd>
+            En pedidos empresariales con cuenta de cobro es necesario un abono previo o el pago
+            total antes de la entrega. Esto nos permite garantizar tu almuerzo y el de todo tu
+            equipo.
           </dd>
           <dt>¿Necesito descargar una app o crear una cuenta?</dt>
           <dd>No. Pides por WhatsApp y listo, sin apps ni registros.</dd>
@@ -259,7 +300,7 @@
         <ul>
           <li>WhatsApp: <a href="https://wa.me/573123010242">+57 312 301 0242</a></li>
           <li>Instagram: <a href="https://instagram.com/sazonalpaso">@sazonalpaso</a></li>
-          <li>Horario: lunes a viernes, 11:30 a.m. a 2:00 p.m.</li>
+          <li>Horario de entrega: lunes a viernes, 12:00 p.m. a 2:00 p.m.</li>
           <li>Ciudad: Bogotá, Colombia</li>
         </ul>
       </main>

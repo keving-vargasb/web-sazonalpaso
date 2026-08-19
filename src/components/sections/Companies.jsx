@@ -60,6 +60,8 @@ export default function Companies() {
               </a>
             </li>
           </ul>
+
+          <p className="lg:col-span-2 border-t border-tinta/10 pt-6 text-sm text-tinta/60">{companies.pago}</p>
         </div>
       </div>
     </section>

@@ -10,10 +10,7 @@ export default function HowItWorks() {
         <div className={`revelar ${visible ? 'revelar-visible' : ''}`}>
           <p className="rotulo mb-3 text-tinta">{howItWorks.eyebrow}</p>
           <h2 className="titulo-seccion text-white">{howItWorks.titulo}</h2>
-          <p className="mt-5 max-w-sm text-lg text-tinta/80">
-            Nada de formularios largos ni menús que llenar: le escribes a una persona y una
-            persona te responde.
-          </p>
+          <p className="mt-5 max-w-sm text-lg text-tinta/80">{howItWorks.intro}</p>
         </div>
 
         {/* the order ticket, printing in as it scrolls into view */}
