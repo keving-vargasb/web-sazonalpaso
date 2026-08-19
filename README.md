@@ -59,6 +59,20 @@ firebase deploy --only firestore:rules
 npm run deploy                # build + deploy de hosting
 ```
 
+### Google Analytics
+
+El sitio inicia Google Analytics (`initAnalytics()` en `src/main.jsx`) apenas carga la página, para
+que las visitas aparezcan en Firebase → **Analytics**. Para activarlo:
+
+1. En la consola de Firebase, ve a **⚙️ Configuración del proyecto → Integrations → Google
+   Analytics** y actívalo (crea o vincula una cuenta de Google Analytics).
+2. Vuelve a **Configuración del proyecto → General → tus apps → app web** y copia el
+   **ID de medición** (`G-XXXXXXXXXX`) que aparece ahí una vez vinculado.
+3. Pégalo en `.env` como `VITE_FIREBASE_MEASUREMENT_ID` y vuelve a construir (`npm run build`) o
+   reinicia `npm run dev`.
+
+Sin ese valor, `initAnalytics()` no hace nada (no se carga el SDK de Analytics).
+
 ### Forma de un pedido en Firestore
 
 ```js

@@ -5,10 +5,21 @@ const config = {
   storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
   messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
   appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID,
 }
 
 /** true only if .env is fully set; avoids crashing locally without credentials. */
 export const firebaseReady = Boolean(config.apiKey && config.projectId)
+
+let appPromise = null
+
+/** Shared app instance so saveOrder() and initAnalytics() never call initializeApp() twice. */
+function getApp() {
+  if (!appPromise) {
+    appPromise = import('firebase/app').then(({ initializeApp }) => initializeApp(config))
+  }
+  return appPromise
+}
 
 let dbPromise = null
 
@@ -19,11 +30,25 @@ let dbPromise = null
 function getDb() {
   if (!firebaseReady) throw new Error('firebase-not-configured')
   if (!dbPromise) {
-    dbPromise = Promise.all([import('firebase/app'), import('firebase/firestore')]).then(
-      ([{ initializeApp }, { getFirestore }]) => getFirestore(initializeApp(config))
+    dbPromise = Promise.all([getApp(), import('firebase/firestore')]).then(
+      ([app, { getFirestore }]) => getFirestore(app)
     )
   }
   return dbPromise
+}
+
+/**
+ * Starts Google Analytics once the page has loaded. Silently no-ops without a
+ * measurement ID (Analytics not yet linked in the Firebase console) or in
+ * environments the SDK can't measure in (e.g. blocked storage, some browsers).
+ */
+export async function initAnalytics() {
+  if (!firebaseReady || !config.measurementId) return
+  const [{ isSupported, getAnalytics }, app] = await Promise.all([
+    import('firebase/analytics'),
+    getApp(),
+  ])
+  if (await isSupported()) getAnalytics(app)
 }
 
 /** Saves an order to the `pedidos` collection and returns its id. */

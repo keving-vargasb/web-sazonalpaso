@@ -122,8 +122,8 @@ export default function Hero() {
       {/* the cinema stage: pinned while you scroll through it, longer on desktop where the
           side-by-side layout can carry the full intro fade + zoom, shorter on mobile where
           it's just the pot's moment */}
-      <div ref={scrubRef} className="relative h-[150vh] lg:h-[320vh]">
-        <div className="sticky top-0 flex h-screen items-center overflow-hidden pb-20 pt-10 sm:pt-16 lg:pt-0">
+      <div ref={scrubRef} className="relative h-[130vh] lg:h-[320vh]">
+        <div className="sticky top-0 flex h-dvh items-center overflow-hidden pb-20 pt-10 sm:pt-16 lg:pt-0">
           {/* deepens at the peak of the scroll-in moment, for a cinematic spotlight feel */}
           <div
             ref={vignetteRef}
@@ -132,11 +132,13 @@ export default function Hero() {
             className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_40%,rgba(34,25,19,0.4)_100%)]"
           />
 
-          {/* texture: faint speed lines, drifting slower than the page as you scroll */}
+          {/* texture: faint speed lines, drifting slower than the page as you scroll —
+              desktop-only, since it's a background flourish that isn't worth a second
+              scroll listener on mobile */}
           <div
             ref={linesRef}
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 opacity-[0.1] will-change-transform"
+            className="pointer-events-none absolute inset-0 hidden opacity-[0.1] will-change-transform lg:block"
           >
             <div className="absolute left-0 top-[15%] h-2 w-48 rounded-full bg-tinta" />
             <div className="absolute left-8 top-1/3 h-2 w-28 rounded-full bg-naranja" />
