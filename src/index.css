@@ -48,6 +48,26 @@
     @apply font-display text-[clamp(2rem,5vw,3.25rem)] font-extrabold leading-[0.95] tracking-[-0.03em];
   }
 
+  /* Naranja → oro gradient text, for the one word per section that should carry the eye. */
+  .texto-degradado {
+    @apply bg-gradient-to-br from-naranja via-candela to-oro bg-clip-text text-transparent;
+  }
+
+  /* Frosted glass panel: nav on scroll, chips over the mesh backdrop. */
+  .vidrio {
+    @apply border border-white/50 bg-white/70 backdrop-blur-xl backdrop-saturate-150;
+  }
+
+  /* Same glass treatment, tuned for sitting on a dark (carbon/naranja) background. */
+  .vidrio-oscuro {
+    @apply border border-white/15 bg-white/10 backdrop-blur-xl backdrop-saturate-150;
+  }
+
+  /* Blurred gradient blob for ambient hero/CTA backdrops — layer 2–3 with different sizes/delays. */
+  .mancha {
+    @apply pointer-events-none absolute rounded-full blur-3xl animate-deriva;
+  }
+
   /* Flat, Apple/Stripe-style buttons: solid color, no shadow theatrics, just a quick color/scale response. */
   .boton {
     @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 font-display text-base
@@ -105,6 +125,15 @@
   .imprimir-visible {
     opacity: 1;
     clip-path: inset(0 0 0% 0);
+  }
+
+  /* Two duplicated tracks scrolling opposite directions; pause both on hover so a dish can be read. */
+  .marquee-pista {
+    @apply flex w-max gap-3 will-change-transform;
+  }
+
+  .marquee-grupo:hover .marquee-pista {
+    animation-play-state: paused;
   }
 
   .boleta::after {

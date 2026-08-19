@@ -51,7 +51,7 @@ export default function WhatsappButton() {
           ref={panelRef}
           role="dialog"
           aria-label="Escríbenos por WhatsApp"
-          className="absolute bottom-[calc(100%+1rem)] right-0 w-[min(22rem,calc(100vw-2.5rem))] origin-bottom-right animate-[entrar_0.3s_cubic-bezier(0.22,1,0.36,1)_backwards] overflow-hidden rounded-2xl border border-tinta/10 bg-white shadow-2xl shadow-tinta/20"
+          className="absolute bottom-[calc(100%+1rem)] right-0 w-[min(22rem,calc(100vw-2.5rem))] origin-bottom-right animate-[entrar_0.3s_cubic-bezier(0.22,1,0.36,1)_backwards] overflow-hidden rounded-3xl border border-tinta/10 bg-white shadow-[0_28px_60px_-20px_rgba(23,15,9,0.45)]"
         >
           <div className="flex items-center gap-3 bg-whatsapp px-5 py-4 text-white">
             <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white/20">
@@ -134,7 +134,7 @@ export default function WhatsappButton() {
             1
           </span>
         )}
-        <span className="relative flex h-16 w-16 items-center justify-center rounded-full bg-whatsapp text-white shadow-lg shadow-whatsapp/30 transition-transform duration-150 group-hover:scale-105 group-active:scale-95">
+        <span className="relative flex h-16 w-16 items-center justify-center rounded-full bg-whatsapp text-white shadow-[0_16px_32px_-8px_rgba(37,211,102,0.55)] transition-transform duration-150 group-hover:scale-105 group-active:scale-95">
           {open ? (
             <svg viewBox="0 0 24 24" className="h-7 w-7" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden="true">
               <path d="M6 6l12 12M18 6L6 18" strokeLinecap="round" />

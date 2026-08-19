@@ -39,7 +39,7 @@ export default function StickyOrderBar() {
 
   return (
     <div
-      className={`fixed inset-x-0 bottom-0 z-40 border-t-2 border-tinta bg-papel/95 backdrop-blur transition-transform duration-300 md:hidden ${
+      className={`vidrio fixed inset-x-0 bottom-0 z-40 border-t-2 border-t-tinta transition-transform duration-300 md:hidden ${
         show ? 'translate-y-0' : 'translate-y-full'
       }`}
     >
@@ -52,7 +52,7 @@ export default function StickyOrderBar() {
           href={whatsappHref}
           target="_blank"
           rel="noopener noreferrer"
-          className="boton-primario !px-5 !py-3 shrink-0"
+          className="boton-primario !px-5 !py-3 shrink-0 shadow-brillo"
           onClick={() => trackEvent('generate_lead', { method: 'whatsapp', ubicacion: 'sticky_bar' })}
         >
           Pedir ahora

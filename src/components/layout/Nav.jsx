@@ -27,15 +27,15 @@ export default function Nav() {
 
   return (
     <header
-      className={`sticky top-0 z-50 transition-colors duration-300 ${
-        stuck ? 'bg-papel/90 backdrop-blur border-b border-tinta/10' : 'bg-transparent'
+      className={`sticky top-0 z-50 transition-all duration-300 ${
+        stuck ? 'vidrio shadow-[0_1px_0_0_rgba(34,25,19,0.08)]' : 'bg-transparent'
       }`}
     >
       <div className="contenedor flex items-center justify-between py-3">
         <a href="#home" className="group flex items-center gap-2.5">
-          <Pot className="h-10 w-10 transition-transform duration-500 group-hover:rotate-[8deg]" animated={false} />
+          <Pot className="h-10 w-10 transition-transform duration-500 group-hover:-rotate-6 group-hover:scale-105" animated={false} />
           <span className="font-display text-lg font-extrabold leading-none tracking-[-0.02em]">
-            Sazón <span className="text-naranja">al Paso</span>
+            Sazón <span className="texto-degradado">al Paso</span>
           </span>
         </a>
 
@@ -44,14 +44,14 @@ export default function Nav() {
             <a
               key={link.href}
               href={link.href}
-              className="font-display text-sm font-semibold text-tinta/70 transition-colors hover:text-naranja"
+              className="relative font-display text-sm font-semibold text-tinta/70 transition-colors hover:text-naranja"
             >
               {link.label}
             </a>
           ))}
           <a
             href="#order"
-            className="boton-primario !px-5 !py-2.5 !text-sm"
+            className="boton-primario !px-5 !py-2.5 !text-sm shadow-brillo transition-transform hover:scale-[1.04]"
             onClick={() => trackEvent('cta_click', { ubicacion: 'nav_desktop' })}
           >
             Pedir almuerzo
@@ -106,7 +106,7 @@ export default function Nav() {
 
       <div
         aria-hidden="true"
-        className="h-[3px] bg-naranja transition-[width] duration-150 ease-out"
+        className="h-[3px] bg-gradient-to-r from-naranja via-candela to-oro transition-[width] duration-150 ease-out"
         style={{ width: `${progress * 100}%` }}
       />
     </header>
