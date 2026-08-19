@@ -23,7 +23,7 @@ export default function Tray() {
         </div>
 
         {/* The tray: one big compartment and three small ones, molded like the real styrofoam one */}
-        <div className="rounded-[28px] border-2 border-tinta bg-crema p-3 shadow-olla sm:p-4">
+        <div className="rounded-[28px] border-2 border-tinta bg-white p-3 shadow-olla sm:p-4">
           <div className="grid gap-3 sm:gap-4 lg:grid-cols-2">
             <Compartment {...big} index={0} visible={visible} icon={IconPlato} tinte="bg-white" />
             <div className="grid gap-3 sm:gap-4 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
@@ -36,7 +36,7 @@ export default function Tray() {
 
         <p className="mt-8 max-w-lg text-sm text-tinta/60">{combo.bajoDemanda}</p>
 
-        <div className="mt-16 rounded-[28px] border-2 border-tinta/10 bg-crema/60 p-6 sm:p-10">
+        <div className="mt-16 rounded-[28px] border-2 border-naranja/25 bg-white p-6 sm:p-10">
           <p className="rotulo mb-3 text-naranja">{armaTuMenu.rotulo}</p>
           <h3 className="font-display max-w-lg text-2xl font-extrabold leading-tight tracking-[-0.02em] sm:text-3xl">
             {armaTuMenu.titulo}
@@ -47,7 +47,7 @@ export default function Tray() {
             {armaTuMenu.platos.map((plato) => (
               <li
                 key={plato}
-                className="rounded-full border border-tinta/15 bg-white px-4 py-2 text-sm font-medium text-tinta/80"
+                className="rounded-full border border-tinta/15 bg-white px-4 py-2 text-sm font-medium text-tinta/80 transition-colors hover:border-naranja/40 hover:bg-naranja/5 hover:text-tinta"
               >
                 {plato}
               </li>

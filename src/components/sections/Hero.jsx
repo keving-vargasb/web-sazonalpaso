@@ -113,7 +113,7 @@ export default function Hero() {
   const scrubRef = useScrollScrub(onProgress)
 
   return (
-    <section id="home" className="relative bg-crema">
+    <section id="home" className="relative bg-papel">
       {/* mobile: plain, static intro — the cinema stage below is pot-only there */}
       <div className="contenedor pb-10 pt-10 lg:hidden">
         <IntroContent />

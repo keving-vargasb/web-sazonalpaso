@@ -72,6 +72,7 @@ In `.claude/skills/` (used via the Skill tool):
 - `ui-ux-pro-max` (nextlevelbuilder) — palettes, typography, UX guidance and icons for interface design.
 - `react-best-practices` (vercel-labs/agent-skills) — React performance rules (some are Next.js/Vercel-specific; this project is Vite, so only the plain-React rules apply, not the Vercel/Next ones).
 - `skill-creator` (anthropics/skills) — for creating or editing this repo's skills.
+- `seo-aeo-best-practices` (sanity-io/agent-toolkit) — SEO/AEO checklist (metadata, JSON-LD, EEAT, AI-answer readiness); some code samples in it are Next.js/Sanity-specific and don't apply here, only the guidance does.
 
 ## Conventions
 

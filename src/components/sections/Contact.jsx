@@ -9,7 +9,12 @@ export default function Contact() {
   const [ref, visible] = useReveal()
 
   return (
-    <section id="order" className="bg-crema py-20 sm:py-28">
+    <section id="order" className="relative overflow-hidden bg-papel py-20 sm:py-28">
+      {/* soft warmth behind the CTA — a glow, not a flat tint wash */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute left-1/2 top-24 -z-10 h-[28rem] w-[28rem] -translate-x-1/2 rounded-full bg-naranja/[0.08] blur-3xl"
+      />
       <div
         ref={ref}
         className={`contenedor revelar text-center ${visible ? 'revelar-visible' : ''}`}
@@ -39,7 +44,7 @@ export default function Contact() {
             <li
               key={item.titulo}
               style={{ '--retraso': `${i * 90}ms` }}
-              className={`revelar rounded-2xl border border-tinta/10 bg-papel p-5 shadow-[0_12px_28px_-16px_rgba(34,25,19,0.35)] transition-transform duration-300 hover:-translate-y-1 ${visible ? 'revelar-visible' : ''}`}
+              className={`revelar rounded-2xl border border-tinta/10 bg-white shadow-[0_12px_28px_-16px_rgba(34,25,19,0.35)] p-5 transition-transform duration-300 hover:-translate-y-1 ${visible ? 'revelar-visible' : ''}`}
             >
               <p className="font-display text-sm font-bold">{item.titulo}</p>
               <p className="mt-1.5 text-sm text-tinta/65">{item.detalle}</p>

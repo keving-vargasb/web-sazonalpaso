@@ -15,7 +15,7 @@ export default function FAQ() {
             <div
               key={item.pregunta}
               style={{ '--retraso': `${i * 70}ms` }}
-              className={`revelar overflow-hidden rounded-2xl border-2 border-tinta bg-crema ${
+              className={`revelar overflow-hidden rounded-2xl border-2 border-tinta bg-white transition-colors hover:border-naranja ${
                 visible ? 'revelar-visible' : ''
               }`}
             >

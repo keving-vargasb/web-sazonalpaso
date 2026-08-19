@@ -10,7 +10,7 @@ export default function Companies() {
         ref={ref}
         className={`contenedor revelar ${visible ? 'revelar-visible' : ''}`}
       >
-        <div className="grid items-center gap-12 rounded-[28px] bg-crema p-8 sm:p-12 lg:grid-cols-2 lg:gap-16">
+        <div className="grid items-center gap-12 rounded-[28px] border-2 border-tinta bg-white p-8 sm:p-12 lg:grid-cols-2 lg:gap-16">
           <div>
             <p className="rotulo mb-3 text-naranja">Pedidos por cantidad</p>
             <h2 className="titulo-seccion">{companies.titulo}</h2>
@@ -20,7 +20,7 @@ export default function Companies() {
             </a>
           </div>
 
-          <ul className="grid gap-px overflow-hidden rounded-2xl border-2 border-tinta bg-tinta">
+          <ul className="grid gap-px overflow-hidden rounded-2xl border-2 border-naranja bg-naranja">
             {companies.puntos.map((point, i) => (
               <li
                 key={point}
