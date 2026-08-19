@@ -21,7 +21,7 @@ Todo el contenido vive en **`src/content/site.js`**. Ahí cambias:
 
 | Dato | Dónde |
 |---|---|
-| WhatsApp, correo, horario | `brand` |
+| WhatsApp, horario | `brand` |
 | Precio del almuerzo y qué incluye cada bandeja | `combo` |
 | Texto de pedidos por cantidad para empresas | `companies` |
 

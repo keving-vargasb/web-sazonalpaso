@@ -8,7 +8,6 @@ export const brand = {
   eslogan: 'Como en casa, pero al paso',
   ciudad: 'Bogotá',
   whatsapp: '573123010242', // international format, no + or spaces
-  correo: 'pedidos@sazonalpaso.co',
   instagram: 'https://instagram.com/sazonalpaso',
   horario: 'Lunes a viernes · 11:30 a 2:00 p.m.',
   pedidosHasta: '10:00 a.m.',
@@ -46,6 +45,31 @@ export const combo = {
   ],
   bajoDemanda:
     'Contamos con menús bajo demanda para gustos o dietas especiales. Escríbenos por WhatsApp y lo cotizamos.',
+}
+
+export const armaTuMenu = {
+  rotulo: 'A tu gusto',
+  titulo: 'Arma tu menú, nosotros lo cocinamos.',
+  texto: 'Manejamos cualquier menú colombiano. Dinos qué se te antoja y lo preparamos como en casa.',
+  platos: [
+    'Arroz con pollo',
+    'Carne asada',
+    'Frijoles',
+    'Lentejas',
+    'Ensaladas',
+    'Pechuga gratinada',
+    'Arroz paisa',
+    'Bandeja paisa',
+    'Sudado de pollo',
+    'Pollo dorado',
+    'Ajiaco',
+    'Sancocho',
+    'Pasta',
+    'Jugo de lulo',
+    'Jugo de maracuyá',
+    'Jugo de mora',
+  ],
+  nota: 'Escríbenos por WhatsApp con lo que se te antoje y armamos el menú contigo, para ti o para todo tu equipo.',
 }
 
 // Written as an order ticket: three steps, each a line-item with its own time.
@@ -87,11 +111,12 @@ export const trust = [
 ]
 
 export const companies = {
-  titulo: 'Almuerzos para tu equipo',
+  titulo: 'Almuerzos para tu equipo o evento',
   texto:
-    'Si en tu oficina, obra o local almuerzan varios, no tienen que salir a buscar. Cotizamos por cantidad, llegamos a una sola hora acordada y facturamos al cierre del mes.',
+    'Llevamos el almuerzo a oficinas, obras, eventos y academias de baile: si en tu equipo o actividad almuerzan varios, no tienen que salir a buscar. Cotizamos por cantidad, llegamos a una sola hora acordada y facturamos al cierre del mes.',
   puntos: [
     'Desde 10 almuerzos diarios',
+    'Oficinas, obras, eventos y academias de baile',
     'Hora fija de entrega, acordada contigo',
     'Menú de la semana por anticipado',
     'Cuenta de cobro mensual',
@@ -108,7 +133,8 @@ export const faq = [
   },
   {
     pregunta: '¿Hasta qué hora puedo pedir?',
-    respuesta: 'Hasta las 10:00 a.m. Entregamos de lunes a viernes entre 11:30 a.m. y 2:00 p.m.',
+    respuesta:
+      'Hasta las 10:00 a.m. para el almuerzo del día. Entregamos de lunes a viernes entre 11:30 a.m. y 2:00 p.m. Para contrataciones y pedidos en cantidad no aplica esta hora: se coordinan solo con anticipación.',
   },
   {
     pregunta: '¿Cuánto cuesta el almuerzo y qué incluye?',
@@ -116,9 +142,9 @@ export const faq = [
       'Desde $16.000, según el menú del día. Incluye plato fuerte, sopa o arroz con leche, jugo natural y gelatina.',
   },
   {
-    pregunta: '¿Hacen pedidos para empresas u oficinas?',
+    pregunta: '¿Hacen pedidos para empresas, eventos o academias?',
     respuesta:
-      'Sí, desde 10 almuerzos diarios, con hora fija de entrega acordada contigo y cuenta de cobro mensual. Escríbenos por WhatsApp para cotizar.',
+      'Sí, llevamos el almuerzo a oficinas, obras, eventos y academias de baile, desde 10 almuerzos diarios, con hora fija de entrega acordada contigo y cuenta de cobro mensual. Escríbenos por WhatsApp para cotizar.',
   },
   {
     pregunta: '¿Necesito descargar una app o crear una cuenta?',

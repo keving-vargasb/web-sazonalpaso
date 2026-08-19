@@ -1,4 +1,4 @@
-import { combo } from '../../content/site'
+import { combo, armaTuMenu } from '../../content/site'
 import { useReveal } from '../../hooks/useReveal'
 
 export default function Tray() {
@@ -35,6 +35,27 @@ export default function Tray() {
         </div>
 
         <p className="mt-8 max-w-lg text-sm text-tinta/60">{combo.bajoDemanda}</p>
+
+        <div className="mt-16 rounded-[28px] border-2 border-tinta/10 bg-crema/60 p-6 sm:p-10">
+          <p className="rotulo mb-3 text-naranja">{armaTuMenu.rotulo}</p>
+          <h3 className="font-display max-w-lg text-2xl font-extrabold leading-tight tracking-[-0.02em] sm:text-3xl">
+            {armaTuMenu.titulo}
+          </h3>
+          <p className="mt-3 max-w-lg text-tinta/70">{armaTuMenu.texto}</p>
+
+          <ul className="mt-6 flex flex-wrap gap-2.5">
+            {armaTuMenu.platos.map((plato) => (
+              <li
+                key={plato}
+                className="rounded-full border border-tinta/15 bg-white px-4 py-2 text-sm font-medium text-tinta/80"
+              >
+                {plato}
+              </li>
+            ))}
+          </ul>
+
+          <p className="mt-6 text-sm text-tinta/60">{armaTuMenu.nota}</p>
+        </div>
       </div>
     </section>
   )

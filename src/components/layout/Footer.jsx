@@ -35,11 +35,6 @@ export default function Footer() {
               </a>
             </li>
             <li>
-              <a href={`mailto:${brand.correo}`} className="hover:text-naranja">
-                {brand.correo}
-              </a>
-            </li>
-            <li>
               <a href={brand.instagram} target="_blank" rel="noopener noreferrer" className="hover:text-naranja">
                 Instagram
               </a>

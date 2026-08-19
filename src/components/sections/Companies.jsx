@@ -45,10 +45,12 @@ export default function Companies() {
             <li className="bg-papel px-5 py-4">
               <p className="rotulo text-tinta/45">Escríbenos</p>
               <a
-                href={`mailto:${brand.correo}`}
+                href={`https://wa.me/${brand.whatsapp}`}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="font-tiquete text-sm text-tinta underline decoration-naranja decoration-2 underline-offset-4"
               >
-                {brand.correo}
+                WhatsApp +{brand.whatsapp}
               </a>
             </li>
           </ul>
