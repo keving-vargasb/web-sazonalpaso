@@ -15,7 +15,7 @@ export default function Contact() {
         className={`contenedor revelar text-center ${visible ? 'revelar-visible' : ''}`}
       >
         <p className="rotulo mb-3 text-tinta">Contáctanos</p>
-        <h2 className="titulo-seccion text-tinta">Haz tu pedido por WhatsApp.</h2>
+        <h2 className="titulo-seccion text-white">Haz tu pedido por WhatsApp.</h2>
         <p className="mx-auto mt-5 max-w-md text-lg text-tinta/80">
           Por ahora recibimos los pedidos directo por WhatsApp: escríbenos y te confirmamos hora
           y punto de entrega. Pedidos hasta las {brand.pedidosHasta}
