@@ -1,0 +1,152 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply relative bg-papel text-tinta font-sans antialiased;
+  }
+
+  /* Faint paper grain over the whole page so flat color fields read as textured, not flat. */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    pointer-events: none;
+    opacity: 0.05;
+    mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  ::selection {
+    @apply bg-naranja text-white;
+  }
+
+  :focus-visible {
+    outline: 3px solid theme('colors.tinta');
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+}
+
+@layer components {
+  .contenedor {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+
+  /* Small mono label: used for times, prices and headers. */
+  .rotulo {
+    @apply font-tiquete text-[11px] uppercase tracking-[0.18em];
+  }
+
+  .titulo-seccion {
+    @apply font-display text-[clamp(2rem,5vw,3.25rem)] font-extrabold leading-[0.95] tracking-[-0.03em];
+  }
+
+  /* Flat, Apple/Stripe-style buttons: solid color, no shadow theatrics, just a quick color/scale response. */
+  .boton {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 font-display text-base
+           font-semibold transition-[background-color,color,border-color,transform] duration-200 ease-out
+           active:scale-[0.97];
+  }
+
+  .boton-primario {
+    @apply boton bg-naranja text-white hover:bg-candela;
+  }
+
+  .boton-secundario {
+    @apply boton border border-tinta/20 bg-transparent text-tinta hover:border-tinta hover:bg-tinta hover:text-crema;
+  }
+
+  .campo {
+    @apply w-full rounded-xl border-2 border-tinta/15 bg-white px-4 py-3 text-base text-tinta
+           placeholder:text-tinta/35 transition-colors focus:border-tinta focus:outline-none;
+  }
+
+  .campo-error {
+    @apply border-candela;
+  }
+
+  /* Scroll-triggered entrance */
+  .revelar {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity 0.6s ease-out, transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--retraso, 0ms);
+  }
+
+  .revelar-visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  /* The order ticket: feeds out from the top like it's printing, edge torn at the bottom. */
+  .boleta {
+    position: relative;
+    clip-path: inset(0 0 0 0);
+  }
+
+  .imprimir {
+    opacity: 0;
+    clip-path: inset(0 0 100% 0);
+    transition: clip-path 0.9s cubic-bezier(0.65, 0, 0.35, 1), opacity 0.3s ease-out;
+  }
+
+  .imprimir-visible {
+    opacity: 1;
+    clip-path: inset(0 0 0% 0);
+  }
+
+  .boleta::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -9px;
+    height: 18px;
+    background: radial-gradient(circle at 9px 9px, transparent 9px, theme('colors.tinta') 9.5px);
+    background-size: 18px 18px;
+    background-repeat: repeat-x;
+  }
+
+}
+
+/* Hero entrance: each element fades and rises in, staggered via animation-delay.
+   Runs on mount (no scroll trigger needed), so the global reduced-motion rule below
+   — which collapses all animation-duration to ~0 — is enough to make it resolve instantly. */
+@keyframes entrar {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+  .revelar {
+    opacity: 1;
+    transform: none;
+  }
+  .imprimir {
+    opacity: 1;
+    clip-path: none;
+  }
+}

@@ -1,0 +1,17 @@
+node_modules/
+dist/
+dist-preview/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+npm-debug.log*
+.vite/
+.firebase/
+.firebaserc.local
+firebase-debug.log
+firestore-debug.log
+.vscode/*
+!.vscode/extensions.json
+.idea/

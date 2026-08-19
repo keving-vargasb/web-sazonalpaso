@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="es-CO">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#F5821F" />
+    <title>Sazón al Paso — Almuerzo casero, donde estés</title>
+    <meta
+      name="description"
+      content="Almuerzo casero completo en Bogotá: plato fuerte, sopa o arroz con leche, jugo y gelatina. Desde $16.000. Pide por WhatsApp."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://sazonalpaso.com/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sazonalpaso.com/" />
+    <meta property="og:site_name" content="Sazón al Paso" />
+    <meta property="og:locale" content="es_CO" />
+    <meta property="og:title" content="Sazón al Paso — Como en casa, pero al paso" />
+    <meta
+      property="og:description"
+      content="Almuerzo casero completo en Bogotá, desde $16.000. Pedidos por WhatsApp y para empresas."
+    />
+    <meta property="og:image" content="https://sazonalpaso.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Sazón al Paso — almuerzo casero a domicilio en Bogotá" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sazón al Paso — Como en casa, pero al paso" />
+    <meta
+      name="twitter:description"
+      content="Almuerzo casero completo en Bogotá, desde $16.000. Pedidos por WhatsApp y para empresas."
+    />
+    <meta name="twitter:image" content="https://sazonalpaso.com/og-image.png" />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!--
+      Structured data for search engines and AI answer engines (ChatGPT, Perplexity, Google AI
+      Overviews). This is a client-rendered SPA, so this is the only content some of those
+      crawlers ever see — keep it in sync by hand with src/content/site.js when prices, hours
+      or the FAQ change.
+    -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FoodEstablishment",
+        "name": "Sazón al Paso",
+        "url": "https://sazonalpaso.com/",
+        "image": "https://sazonalpaso.com/og-image.png",
+        "telephone": "+573123010242",
+        "email": "pedidos@sazonalpaso.co",
+        "priceRange": "Desde $16.000",
+        "servesCuisine": "Colombiana",
+        "areaServed": { "@type": "City", "name": "Bogotá" },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Bogotá",
+          "addressCountry": "CO"
+        },
+        "sameAs": ["https://instagram.com/sazonalpaso"],
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "11:30",
+          "closes": "14:00"
+        },
+        "hasMenu": {
+          "@type": "Menu",
+          "name": "Almuerzo completo",
+          "hasMenuSection": {
+            "@type": "MenuSection",
+            "name": "Almuerzo completo",
+            "hasMenuItem": [
+              {
+                "@type": "MenuItem",
+                "name": "El seco",
+                "description": "Principio del día, proteína a la plancha o guisada, arroz blanco y tajada."
+              },
+              {
+                "@type": "MenuItem",
+                "name": "La sopa",
+                "description": "Sopa del día; algunos días la cambiamos por arroz con leche."
+              },
+              {
+                "@type": "MenuItem",
+                "name": "El jugo",
+                "description": "Jugo natural del día, en agua o leche: mora, lulo, maracuyá o guanábana."
+              },
+              {
+                "@type": "MenuItem",
+                "name": "La gelatina",
+                "description": "Gelatina de la casa para cerrar el almuerzo."
+              }
+            ]
+          }
+        },
+        "potentialAction": {
+          "@type": "OrderAction",
+          "target": {
+            "@type": "EntryPoint",
+            "urlTemplate": "https://wa.me/573123010242",
+            "actionPlatform": ["http://schema.org/DesktopWebPlatform", "http://schema.org/MobileWebPlatform"]
+          }
+        }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Cómo hago un pedido?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nos escribes por WhatsApp con cuántos almuerzos quieres y a dónde llegan. Te confirmamos hora exacta de entrega y punto de encuentro en minutos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Hasta qué hora puedo pedir?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Hasta las 10:00 a.m. Entregamos de lunes a viernes entre 11:30 a.m. y 2:00 p.m."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto cuesta el almuerzo y qué incluye?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Desde $16.000, según el menú del día. Incluye plato fuerte, sopa o arroz con leche, jugo natural y gelatina."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Hacen pedidos para empresas u oficinas?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, desde 10 almuerzos diarios, con hora fija de entrega acordada y cuenta de cobro mensual. Escríbenos por WhatsApp para cotizar."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Necesito descargar una app o crear una cuenta?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Pides por WhatsApp y listo, sin apps ni registros."
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!--
+      Plain-text mirror of the page for crawlers that don't execute JavaScript (this is a
+      client-rendered SPA, so #root above is empty until React mounts). Several AI crawlers
+      — GPTBot, ClaudeBot, PerplexityBot — fetch raw HTML only, so this is what they read.
+      Keep this in rough sync with src/content/site.js; it doesn't need to match word for word,
+      just stay factually correct.
+    -->
+    <noscript>
+      <main>
+        <h1>Sazón al Paso — Como en casa, pero al paso</h1>
+        <p>
+          Almuerzo casero completo en Bogotá: plato fuerte, sopa o arroz con leche, jugo natural y
+          gelatina. Desde $16.000, según el menú del día. Se pide por WhatsApp, sin apps ni
+          registros.
+        </p>
+        <h2>La bandeja</h2>
+        <ul>
+          <li>El seco — proteína a la plancha o guisada, arroz blanco y tajada.</li>
+          <li>La sopa del día (algunos días, arroz con leche).</li>
+          <li>Jugo natural del día, en agua o leche.</li>
+          <li>Gelatina de la casa.</li>
+        </ul>
+        <h2>Cómo pedir</h2>
+        <ol>
+          <li>Escribes por WhatsApp cuántos almuerzos y a dónde, antes de las 10:00 a.m.</li>
+          <li>Te confirmamos hora exacta de entrega y punto de encuentro.</li>
+          <li>La bandeja llega caliente y sellada entre 11:30 a.m. y 2:00 p.m., lunes a viernes.</li>
+        </ol>
+        <h2>Almuerzos para empresas</h2>
+        <p>
+          Pedidos por cantidad para oficinas, obras o locales: desde 10 almuerzos diarios, hora
+          fija de entrega y cuenta de cobro mensual.
+        </p>
+        <h2>Preguntas frecuentes</h2>
+        <dl>
+          <dt>¿Cómo hago un pedido?</dt>
+          <dd>
+            Nos escribes por WhatsApp con cuántos almuerzos quieres y a dónde llegan. Te
+            confirmamos hora exacta de entrega y punto de encuentro en minutos.
+          </dd>
+          <dt>¿Hasta qué hora puedo pedir?</dt>
+          <dd>Hasta las 10:00 a.m. Entregamos de lunes a viernes entre 11:30 a.m. y 2:00 p.m.</dd>
+          <dt>¿Cuánto cuesta el almuerzo y qué incluye?</dt>
+          <dd>
+            Desde $16.000, según el menú del día. Incluye plato fuerte, sopa o arroz con leche,
+            jugo natural y gelatina.
+          </dd>
+          <dt>¿Hacen pedidos para empresas u oficinas?</dt>
+          <dd>
+            Sí, desde 10 almuerzos diarios, con hora fija de entrega acordada y cuenta de cobro
+            mensual. Escríbenos por WhatsApp para cotizar.
+          </dd>
+          <dt>¿Necesito descargar una app o crear una cuenta?</dt>
+          <dd>No. Pides por WhatsApp y listo, sin apps ni registros.</dd>
+        </dl>
+        <h2>Contacto</h2>
+        <ul>
+          <li>WhatsApp: <a href="https://wa.me/573123010242">+57 312 301 0242</a></li>
+          <li>Correo: <a href="mailto:pedidos@sazonalpaso.co">pedidos@sazonalpaso.co</a></li>
+          <li>Instagram: <a href="https://instagram.com/sazonalpaso">@sazonalpaso</a></li>
+          <li>Horario: lunes a viernes, 11:30 a.m. a 2:00 p.m.</li>
+          <li>Ciudad: Bogotá, Colombia</li>
+        </ul>
+      </main>
+    </noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
