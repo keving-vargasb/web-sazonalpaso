@@ -63,6 +63,11 @@
     @apply boton border border-tinta/20 bg-transparent text-tinta hover:border-tinta hover:bg-tinta hover:text-crema;
   }
 
+  /* For CTAs sitting on a solid-naranja section: white pops off the color instead of vanishing into it. */
+  .boton-invertido {
+    @apply boton bg-white text-tinta hover:bg-tinta hover:text-white;
+  }
+
   .campo {
     @apply w-full rounded-xl border-2 border-tinta/15 bg-white px-4 py-3 text-base text-tinta
            placeholder:text-tinta/35 transition-colors focus:border-tinta focus:outline-none;

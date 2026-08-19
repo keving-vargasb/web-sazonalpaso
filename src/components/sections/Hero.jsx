@@ -62,7 +62,6 @@ export default function Hero() {
   const captionRef = useRef(null)
   const captionMobileRef = useRef(null)
   const potWrapRef = useRef(null)
-  const glowRef = useRef(null)
   const tagRef = useRef(null)
   const vignetteRef = useRef(null)
   const cueRef = useRef(null)
@@ -95,9 +94,6 @@ export default function Hero() {
     }
     if (potWrapRef.current) {
       potWrapRef.current.style.transform = `scale(${1 + 0.6 * peak})`
-    }
-    if (glowRef.current) {
-      glowRef.current.style.opacity = String(0.5 + 0.4 * peak)
     }
     if (tagRef.current) {
       tagRef.current.style.opacity = String(1 - peak)
@@ -167,11 +163,6 @@ export default function Hero() {
 
             {/* the pot, the star of the show */}
             <div className="relative mx-auto w-full max-w-sm lg:max-w-none">
-              <div
-                ref={glowRef}
-                aria-hidden="true"
-                className="absolute inset-0 -z-10 rounded-full bg-naranja/20 blur-3xl animate-pulse [animation-duration:4s]"
-              />
               <div ref={potWrapRef} className="will-change-transform">
                 <Pot className="w-full animate-flotar drop-shadow-[0_18px_28px_rgba(34,25,19,0.18)]" animated />
               </div>

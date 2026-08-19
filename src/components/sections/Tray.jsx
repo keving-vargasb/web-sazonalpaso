@@ -25,11 +25,11 @@ export default function Tray() {
         {/* The tray: one big compartment and three small ones, molded like the real styrofoam one */}
         <div className="rounded-[28px] border-2 border-tinta bg-white p-3 shadow-olla sm:p-4">
           <div className="grid gap-3 sm:gap-4 lg:grid-cols-2">
-            <Compartment {...big} index={0} visible={visible} icon={IconPlato} tinte="bg-white" />
+            <Compartment {...big} index={0} visible={visible} icon={IconPlato} acento="bg-naranja/10" />
             <div className="grid gap-3 sm:gap-4 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
-              <Compartment {...smalls[0]} index={1} visible={visible} icon={IconSopa} tinte="bg-aji/[0.08]" />
-              <Compartment {...smalls[1]} index={2} visible={visible} icon={IconJugo} tinte="bg-naranja/[0.08]" />
-              <Compartment {...smalls[2]} index={3} visible={visible} icon={IconGelatina} tinte="bg-candela/[0.08]" />
+              <Compartment {...smalls[0]} index={1} visible={visible} icon={IconSopa} acento="bg-aji/10" />
+              <Compartment {...smalls[1]} index={2} visible={visible} icon={IconJugo} acento="bg-naranja/10" />
+              <Compartment {...smalls[2]} index={3} visible={visible} icon={IconGelatina} acento="bg-candela/10" />
             </div>
           </div>
         </div>
@@ -61,17 +61,19 @@ export default function Tray() {
   )
 }
 
-function Compartment({ titulo, detalle, etiqueta, grande = false, index = 0, visible = false, icon: Icon, tinte }) {
+function Compartment({ titulo, detalle, etiqueta, grande = false, index = 0, visible = false, icon: Icon, acento }) {
   return (
     <article
       style={{ '--retraso': `${index * 90}ms` }}
-      className={`revelar relative flex flex-col justify-between rounded-2xl ${tinte} p-6 shadow-molde transition-transform duration-300 hover:-translate-y-1 ${
+      className={`revelar relative flex flex-col justify-between rounded-2xl border border-tinta/10 bg-white p-6 shadow-molde transition-transform duration-300 hover:-translate-y-1 ${
         visible ? 'revelar-visible' : ''
       } ${grande ? 'lg:min-h-[19rem]' : ''}`}
     >
       <div>
         <div className="mb-4 flex items-start justify-between gap-3">
-          <Icon className={grande ? 'h-14 w-14' : 'h-11 w-11'} />
+          <span className={`inline-flex rounded-xl p-2.5 ${acento}`}>
+            <Icon className={grande ? 'h-11 w-11' : 'h-8 w-8'} />
+          </span>
           <p className="rotulo pt-1 text-right text-tinta/40">{etiqueta}</p>
         </div>
         <h3

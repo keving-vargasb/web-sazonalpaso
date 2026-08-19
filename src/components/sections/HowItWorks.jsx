@@ -5,12 +5,12 @@ export default function HowItWorks() {
   const [ref, visible] = useReveal()
 
   return (
-    <section className="overflow-hidden bg-tinta py-20 text-crema sm:py-28">
+    <section className="overflow-hidden bg-naranja py-20 sm:py-28">
       <div ref={ref} className="contenedor grid items-center gap-14 lg:grid-cols-[0.9fr_1.1fr]">
         <div className={`revelar ${visible ? 'revelar-visible' : ''}`}>
-          <p className="rotulo mb-3 text-naranja">{howItWorks.eyebrow}</p>
-          <h2 className="titulo-seccion text-crema">{howItWorks.titulo}</h2>
-          <p className="mt-5 max-w-sm text-lg text-crema/65">
+          <p className="rotulo mb-3 text-tinta">{howItWorks.eyebrow}</p>
+          <h2 className="titulo-seccion text-tinta">{howItWorks.titulo}</h2>
+          <p className="mt-5 max-w-sm text-lg text-tinta/80">
             Nada de formularios largos ni menús que llenar: le escribes a una persona y una
             persona te responde.
           </p>

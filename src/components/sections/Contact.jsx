@@ -9,19 +9,14 @@ export default function Contact() {
   const [ref, visible] = useReveal()
 
   return (
-    <section id="order" className="relative overflow-hidden bg-papel py-20 sm:py-28">
-      {/* soft warmth behind the CTA — a glow, not a flat tint wash */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute left-1/2 top-24 -z-10 h-[28rem] w-[28rem] -translate-x-1/2 rounded-full bg-naranja/[0.08] blur-3xl"
-      />
+    <section id="order" className="bg-naranja py-20 sm:py-28">
       <div
         ref={ref}
         className={`contenedor revelar text-center ${visible ? 'revelar-visible' : ''}`}
       >
-        <p className="rotulo mb-3 text-naranja">Contáctanos</p>
-        <h2 className="titulo-seccion">Haz tu pedido por WhatsApp.</h2>
-        <p className="mx-auto mt-5 max-w-md text-lg text-tinta/75">
+        <p className="rotulo mb-3 text-tinta">Contáctanos</p>
+        <h2 className="titulo-seccion text-tinta">Haz tu pedido por WhatsApp.</h2>
+        <p className="mx-auto mt-5 max-w-md text-lg text-tinta/80">
           Por ahora recibimos los pedidos directo por WhatsApp: escríbenos y te confirmamos hora
           y punto de entrega. Pedidos hasta las {brand.pedidosHasta}
         </p>
@@ -34,9 +29,9 @@ export default function Contact() {
         >
           <span
             aria-hidden="true"
-            className="absolute inset-0 rounded-full bg-naranja/60 animate-ping [animation-duration:2.2s] group-hover:hidden"
+            className="absolute inset-0 rounded-full bg-white/50 animate-ping [animation-duration:2.2s] group-hover:hidden"
           />
-          <span className="boton-primario relative z-10">Quiero hacer un pedido</span>
+          <span className="boton-invertido relative z-10">Quiero hacer un pedido</span>
         </a>
 
         <ul className="mx-auto mt-12 grid max-w-2xl gap-6 text-left sm:grid-cols-3">
@@ -52,25 +47,25 @@ export default function Contact() {
           ))}
         </ul>
 
-        <div className="mx-auto mt-10 flex max-w-md flex-wrap items-center justify-center gap-x-10 gap-y-4 border-t border-tinta/15 pt-6">
+        <div className="mx-auto mt-10 flex max-w-md flex-wrap items-center justify-center gap-x-10 gap-y-4 border-t border-tinta/20 pt-6">
           <div>
-            <p className="rotulo text-tinta/45">WhatsApp</p>
+            <p className="rotulo text-tinta/60">WhatsApp</p>
             <a
               href={whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="font-tiquete text-sm underline decoration-naranja decoration-2 underline-offset-4"
+              className="font-tiquete text-sm text-tinta underline decoration-tinta/50 decoration-2 underline-offset-4"
             >
               +{brand.whatsapp}
             </a>
           </div>
           <div>
-            <p className="rotulo text-tinta/45">Horario</p>
-            <p className="font-tiquete text-sm">{brand.horario}</p>
+            <p className="rotulo text-tinta/60">Horario</p>
+            <p className="font-tiquete text-sm text-tinta">{brand.horario}</p>
           </div>
           <div>
-            <p className="rotulo text-tinta/45">Precio</p>
-            <p className="font-tiquete text-sm">
+            <p className="rotulo text-tinta/60">Precio</p>
+            <p className="font-tiquete text-sm text-tinta">
               {combo.nombre} · {combo.precio}
             </p>
           </div>
